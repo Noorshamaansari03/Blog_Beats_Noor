@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "847289682130",
+    "project_id": "blog-beats-e7812",
+    "storage_bucket": "blog-beats-e7812.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:847289682130:android:27c2f18ca3502d042cc50b",
+        "android_client_info": {
+          "package_name": "com.example.blogbeats"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCF8jb72oE3qqr0DZBX6IMZ1eaqRNCIAZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

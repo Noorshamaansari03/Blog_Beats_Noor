@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BlogBeats" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+
+       <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <item name="android:statusBarColor">@android:color/holo_blue_dark</item>
+    </style>
+
+    <style name="Theme.BlogBeats" parent="Base.Theme.BlogBeats" />
+    <style name="round" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
